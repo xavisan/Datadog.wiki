@@ -50,8 +50,7 @@ Tendremos en cuenta los valores especificaros en el correspondiente código,tale
 
 		`"renotify_interval": 60,`
 
-		`"escalation_message": "Exist any problem with the CPU load in the Kubernetes cluster, please review this 
-problem"`
+		`"escalation_message": "Exist any problem with the CPU load in the Kubernetes cluster, please review this problem"`
 
 	`}`
 
