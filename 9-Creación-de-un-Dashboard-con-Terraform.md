@@ -3,6 +3,9 @@ Creación de un Dashboard con Terraform
 Para la creación de un Dashboard con Terraform en nuestro caso usaremos una plataforma muy sencilla, nos basaremos básicamente en la monitorización de disponibilidad de servicios.
 
 
+![](https://github.com/xavisan/Datadog/raw/master/Images/C04.gif)
+
+
 Terraform, dispone de un template en su documentación para poder configurar cada uno de los componentes específicos con terraform, aunque más o menos se puede deducir a que corresponde cada elemento, no está lo suficientemente claro, para ello utilizaremos el primero de los templates que se facilitan en este link:  
 
 
