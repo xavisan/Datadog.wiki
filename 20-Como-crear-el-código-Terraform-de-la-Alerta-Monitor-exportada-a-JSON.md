@@ -128,4 +128,5 @@ Todos estos valores serán sustituidos en el código Terraform correspondiente a
 `}`
 
 
-De esta forma tendríamos el correspondiente código para Monitoring.  El tipo de alerta, queda especificado en el valor que se especifica en Type: en nuestro caso “query.alert”.
+
+De esta forma tendríamos el correspondiente código para Monitoring.  El tipo de alerta, queda especificado en el valor que se especifica en Type: en nuestro caso “**query.alert**”.
