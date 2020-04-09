@@ -51,6 +51,11 @@ Realmente es una herramienta bastante interesante, inicialmente nos centraremos 
 
 Pulsaremos Skip, y continuaremos con la parte de monitorización únicamente de Kubernetes, Al pulsar Skip, accederemos a la consola de administración global de Datadog.
 
+### Recepción de e-Mail de Datadog
+
+Cuando se finaliza este paso, Datadog, remite un e-Mail con el siguiente contenido de tipo formativo y correspondiente a los pasos a seguir pero sin explicación de como configurar cada elemento (eso se hecha mucho de menos, ya que realmente no es intuitivo, aunque aparentemente sencillo de utilizar), hay que tener en cuenta que para poder preparar un Dashboard en condiciones (sobre todo a nivel de código) es necesario saber como funciona la correspondiente herramienta.
+
+Recibido este e-Mail se procede a visualizar el correspondiente “training” de creación de un nuevo Dashboard.
 
 
 
