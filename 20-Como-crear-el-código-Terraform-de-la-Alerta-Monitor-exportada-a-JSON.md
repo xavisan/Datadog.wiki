@@ -53,7 +53,6 @@ Tendremos en cuenta los valores especificaros en el correspondiente código,tale
 		`"escalation_message": "Exist any problem with the CPU load in the Kubernetes cluster, please review this problem"`
 
 	`}`
-
 `}`
 
  
