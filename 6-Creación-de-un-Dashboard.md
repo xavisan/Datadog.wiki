@@ -41,3 +41,9 @@ Podremos ir seleccionando elementos, de gráficos, así que generaremos un Dashb
 Estos Dahbards al tratarse y al ser totalmente configurables permiten muchas funcionalidades realmente muy interesantes,
 Pulsaremos sobre “Finish editing” para finalizar.
 
+
+Sobre la información referenciada del Dashboard, es interesante leer la documentación correspondiente a los recursos sobre las métricas, dónde se especifican procesos de detección de errores o problemas,
+
+
+https://www.datadoghq.com/blog/how-to-monitor-docker-resource-metrics
+
