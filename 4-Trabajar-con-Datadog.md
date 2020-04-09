@@ -1,0 +1,3 @@
+Para verificar la funcionalidad de Datadog con Kubernetes, se ha procedido a crear un cluster de cubernetes, para de esta forma poder verificar el proceso de monitorización que elementos se pueden monitorizar así como las distintas opciones a nivel de Dashboard, para ello deberemos de crear un Cluster de Kubernetes, con al menos 2 worked groups, el código de como realizar esto, lo teneis en uno de mis repositorios.
+
+Una vez que el Cluster esté creado, procederemos a la creación de una cuenta Trial.
