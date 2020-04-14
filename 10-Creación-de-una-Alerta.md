@@ -26,3 +26,33 @@ Referencia: https://docs.datadoghq.com/monitors/monitor_types/
 
 
 Para realizar la creación de una nueva Alerta, pulsaremos sobre “New Monitor”
+
+![](https://github.com/xavisan/Datadog/blob/master/Images/ALERT01.GIF)
+
+Apareciendo las distintas opciones en función de lo que deseemos crear,
+
+![](https://github.com/xavisan/Datadog/blob/master/Images/ALERT02.GIF)
+
+En cada una de las distintas opciones, nos mostrará una imagen con una descripción de lo que es posible realizar en cada una de ellas.
+
+En nuestro ejemplo utilizaremos la opción de “Metric”, donde será necesario rellenar una serie de apartados relacionado con el tipo de métrica a medir, 
+
+![](https://github.com/xavisan/Datadog/blob/master/Images/ALERT03.GIF)
+
+Podremos seleccionar la métrica correspondiente en el apartado de “Metric”,
+
+![](https://github.com/xavisan/Datadog/blob/master/Images/ALERT04.GIF)
+
+Un ejemplo sencillo sería por ejemplo generar una alerta para la kubernetes, por ejemplo utilizar la métrica correspondiente a “kubernetes.cpu.load.10.avg”, especificando las alertas para carga a nivel de CPU por ejemplo en:
+
+![](https://github.com/xavisan/Datadog/blob/master/Images/ALERT05.GIF)
+
+Se procederá a rellanar el resto de campos como se especifica pudiendo variar en función de las necesidades:
+
+![](https://github.com/xavisan/Datadog/blob/master/Images/ALERT06.GIF)
+
+Procediendose a rellenar el campo de notificaciones tal y como se muestra:
+
+![](https://github.com/xavisan/Datadog/blob/master/Images/ALERT07.GIF)
+
+En el caso de que todos los campos no estén rellenados la alerta no será generada y no permitirá la grabación de la misma, quedando el botón de “Save” desactivado.
