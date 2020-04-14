@@ -74,7 +74,7 @@ Todos estos valores serán sustituidos en el código Terraform correspondiente a
 
   `type               = "query alert"`
 
-  `message            = "Monitor triggered. Notify: @javier.sanchez@asg.com"`
+  `message            = "Monitor triggered. Notify: @javier.sanchez@dominio.com"`
 
   `escalation_message = "Exist any problem with the CPU load in the Kubernetes cluster, please review this problem"`
 
