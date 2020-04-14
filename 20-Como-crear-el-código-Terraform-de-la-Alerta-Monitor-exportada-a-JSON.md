@@ -10,7 +10,7 @@ Tendremos en cuenta los valores especificaros en el correspondiente código,tale
 
 	`"query": "avg(last_5m):avg:kubernetes.cpu.load.10s.avg{*} > 90",`
 
-	`"message": "Monitor triggered. Notify: @javier.sanchez@asg.com",`
+	`"message": "Monitor triggered. Notify: @javier.sanchez@dominio.com",`
 
 	`"tags": [`
 
