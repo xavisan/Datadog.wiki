@@ -46,3 +46,12 @@ Las alertas están divididas en varios apartados,
 Monitors, Manage Monitor, Monitor Status, Check Summary, Notifications y Downtimes, así como los Service Level Objects.
 
 **Nota importante:** Hay que tener en cuenta que las alertas no son exportables con JSON en un Dashboard.
+
+El alert_ID esta especificado en la alerta que se crea, concretamente en el apartado de Properties de la alerta generada, tal y como se muestra:
+
+![](https://github.com/xavisan/Datadog/blob/master/Images/A04.GIF)
+
+En donde tenemos el nombre de Custom_Check, podemos observar el ID correspondiente a la alerta.
+
+Nota: Hay que tener en cuenta que todas las generaciones de gráficos funcionan de la misma forma en Datadog.
+
