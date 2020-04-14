@@ -21,6 +21,8 @@ El proceso de creación de una Application Key (APP_KEY) es idéntica que en la 
 Estas claves serán las que posteriormente especificaremos en el fichero de terraform, terraform.tfvars, tal y como se muestra:
 
 _**datadog_api_key="xxxxxxxxxx"**_
+
 _**datadog_app_key="xxxxxxxxxx"**_
+
 _**datadog_host="http://api.datadoghq.eu"**_
 
