@@ -13,20 +13,31 @@ La selección de la alerta aparecerá cuando la tengamos creada, tal y como se m
 
 En el caso de código de Terraform será especificado de la siguiente forma:
 
-`# widget     alert_graph_definition Graphic
+``# widget     alert_graph_definition Graphic`
 
-  widget {
-    alert_graph_definition {
-      alert_id = "895605"
-      # tipo de visualizacion Timeseries, Toplist
-      viz_type = "timeseries"
-      title = "System CPU user"
-      time = {
-        live_span = "1h"
-      }
-    }
-  }
-`
+  `widget {`
+
+    `alert_graph_definition {`
+
+      `alert_id = "895605"`
+
+      `# tipo de visualizacion Timeseries, Toplist`
+
+      `viz_type = "timeseries"`
+
+      `title = "System CPU user"`
+
+      `time = {`
+
+        `live_span = "1h"`
+
+      `}`
+
+    `}`
+
+  `}`
+
+``
 
 
 Sobre el apartado de alert_id, es necesario crear una alerta, para asignar correctamente el ID que corresponde.
