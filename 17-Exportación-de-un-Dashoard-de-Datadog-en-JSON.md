@@ -20,8 +20,7 @@ En nuestro ejemplo el “código” que ha estado cortado por saltos de línea p
 
         `:{"type":"timeseries","requests":[{"q":"top(avg:system.cpu.user{*} by {service}, 10, 'mean', 'desc')",`
 
-            `"display_type":"line","style":{"palette":"dog_classic","line_type":"solid","line_width":"normal"}}],"yaxis":
-{"label":"","scale":"linear","min":"auto","max":"auto","include_zero":true},`
+            `"display_type":"line","style":{"palette":"dog_classic","line_type":"solid","line_width":"normal"}}],"yaxis":{"label":"","scale":"linear","min":"auto","max":"auto","include_zero":true},`
 
             `"title":"Avg of system.cpu.user over * by service","show_legend":false,"legend_size":"0"}},`
 
@@ -29,35 +28,25 @@ En nuestro ejemplo el “código” que ha estado cortado por saltos de línea p
 
                 `"display_type":"line","style":{"palette":"dog_classic","line_type":"solid","line_width":"normal"}}],`
 
-                `"yaxis":{"label":"","scale":"linear","min":"auto","max":"auto","include_zero":true},"title":"Avg of 
-system.cpu.user over *",`
+                `"yaxis":{"label":"","scale":"linear","min":"auto","max":"auto","include_zero":true},"title":"Avg of system.cpu.user over *",`
 
-                    `"show_legend":false,"legend_size":"0"}},{"id":28xxxxxxx7105xxxxx,"definition":
-{"type":"check_status","title":"Agent Up Working",`
+                    `"show_legend":false,"legend_size":"0"}},{"id":28xxxxxxx7105xxxxx,"definition":{"type":"check_status","title":"Agent Up Working",`
 
-                        `"check":"kubernetes.kubelet.check.ping","grouping":"cluster","group_by":[],"tags":["*"]}},
-{"id":4168267465123914,"definition":`
+                        `"check":"kubernetes.kubelet.check.ping","grouping":"cluster","group_by":[],"tags":["*"]}},{"id":4168267465123914,"definition":`
 
-                            `{"type":"timeseries","requests":
-[{"q":"avg:docker.cpu.usage{*}","display_type":"line","style":{"palette":"dog_classic","line_type":"solid",`
+                            `{"type":"timeseries","requests":[{"q":"avg:docker.cpu.usage{*}","display_type":"line","style":{"palette":"dog_classic","line_type":"solid",`
 
-                                `"line_width":"normal"}}],"yaxis":
-{"label":"","scale":"linear","min":"auto","max":"auto","include_zero":true},`
+                                `"line_width":"normal"}}],"yaxis":{"label":"","scale":"linear","min":"auto","max":"auto","include_zero":true},`
 
-                                `"title":"Docker CPU usage","show_legend":false,"legend_size":"0"}},
-{"id":447549545278352,"definition":`
+                                `"title":"Docker CPU usage","show_legend":false,"legend_size":"0"}},{"id":447549545278352,"definition":`
 
-                                    `{"type":"query_value","requests":
-[{"q":"avg:system.load.1{*}","aggregator":"avg","conditional_formats":`
+                                    `{"type":"query_value","requests":[{"q":"avg:system.load.1{*}","aggregator":"avg","conditional_formats":`
 
-                                        `[{"comparator":">","value":90,"palette":"white_on_red"},
-{"comparator":">=","value":70,"palette":"white_on_yellow"},`
+                                        `[{"comparator":">","value":90,"palette":"white_on_red"},{"comparator":">=","value":70,"palette":"white_on_yellow"},`
 
-                                            `{"comparator":"<","value":70,"palette":"white_on_green"}]}],"title":"System 
-Load"}}],"template_variables":`
+                                            `{"comparator":"<","value":70,"palette":"white_on_green"}]}],"title":"System Load"}}],"template_variables":`
 
-                                                `[],"layout_type":"ordered","is_read_only":false,"notify_list":
-[],"id":"wg6-wkj-jmy"}`
+                                                `[],"layout_type":"ordered","is_read_only":false,"notify_list":[],"id":"wg6-wkj-jmy"}`
 
 
 Los ID corresponden a cada uno de los gráficos generados, con los correspondientes valores especificados en cada uno de los distintos módulos, ello nos permite además el disponer de una copia de seguridad en caso de desear utilizarlo.
